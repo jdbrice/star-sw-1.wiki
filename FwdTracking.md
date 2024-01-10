@@ -9,40 +9,6 @@ In production (with standard options and config etc.) the FWD tracking can be ru
 in, dev2022, db, StEvent, MuDST, fcs, fst, ftt, fwdTrack
 ```
 
-## How to run tracking on simulation
-
-Sim link the `sim` macro directory at project root
-
-```sh
-ln -s StRoot/StFwdTrackMaker/macro/sim sim
-```
-
-There are three scripts that provide starsim + bfc:
-
-1. Test track seed finder only (no track fitting)
-
-    ```sh
-    ./sim/run_batch_seed <JOB_ID>
-    ```
-
-    Uses the `seed.xml` configuration file
-
-2. Test track fitting (with MC track finding)
-
-    ```sh
-    ./sim/run_batch_fast <JOB_ID>
-    ```
-
-    Uses the `fast_track.xml` configuration, check for exaxt options
-
-3. Test track finding + fitting (analog to running on data) 
-
-    ```sh
-    ./sim/run_batch_full <JOB_ID>
-    ```
-
-    NOTE: "full" does not necessarily mean FST and PV are included, check the config file "full_track.xml"
-
 ## Run tracking on data from DAQ files
 
 The Forward upgrade group has shared disk space at:
