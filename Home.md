@@ -1,13 +1,33 @@
 Welcome to the fwd-software wiki!
 
+## Weekly meetings
+ZOOM connection:  
+https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
+
+### Presentations
+- January 5, 2024 
+  - Daniel : [Software Tutorial](https://drupal.star.bnl.gov/STAR/system/files/jdb_sw_tutorial.pdf)
+- December 15, 2023 
+  - Sean Preins : [FCS Jet Calibration](https://drupal.star.bnl.gov/STAR/system/files/FCS%20Jet%20Calibration%20Dec-15.pdf)
+- December 8, 2023 
+  - Daniel : [FWD Tracking Updates](https://drupal.star.bnl.gov/STAR/system/files/jdb_sc_fwd_update_06122023_0.pdf)
+  - Sean Preins, Barak Schmookler : [FCS Jet Calibration](https://drupal.star.bnl.gov/STAR/system/files/FCS%20Jet%20Calibration%20Dec-8.pdf)
+  - Manny : [StFcsTriggerSimMaker Performance in Simulation and Data](https://drupal.star.bnl.gov/STAR/system/files/12%3A08-fcsTrigSim_Sim_and_Data.pdf)
+- December 1, 2023:
+  - Sean Preins, Barak Schmookler : [FCS Jet Calibration](https://drupal.star.bnl.gov/STAR/system/files/FCS%20Jet%20Calibration%20Dec-1.pdf)
+  - Borna Maghoul (Kumar) [StFcsClusterMaker Neighboring Tower Issues](https://drupal.star.bnl.gov/STAR/system/files/FCS_Cluster_intro.pdf)
+- November 17, 2023:
+  - Sean Preins, Barak Schmookler [FCS Jet Calibration](https://drupal.star.bnl.gov/STAR/system/files/FCS%20Jet%20Calibration%20Nov-17_0.pdf)
+
+
 ## TODO
 - [ ] Add scripts / directions to Wiki for running Pythia with FWD codes 
-- [o] Pico Dst Integration
+- [ ] Pico Dst Integration
   - [x] Meeting, invite Grigory for discussion
   - [ ] FCS Hits 
   - [x] FCS Clusters
-  - [ ] Ftt Points
-  - [ ] Fst Points
+  - [ ] Ftt Points (Won't be in Pico)
+  - [ ] Fst Points (Not needed now)
   - [x] Fwd Tracks
   - [ ] Associations between FWD tracks and FCS clusters
 - [o] J/psi analysis
