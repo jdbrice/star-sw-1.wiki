@@ -52,7 +52,7 @@ git clone --no-checkout https://github.com/jdbrice/star-sw-1 star-sw-fwd
 cd star-sw-fwd
 
 git config core.sparseCheckout true
-echo "StRoot/StFwd*" >> .git/info/sparse-checkout
+echo "StRoot/StFwd*" > .git/info/sparse-checkout
 echo "StRoot/StFtt*" >> .git/info/sparse-checkout
 echo "StRoot/StFst*" >> .git/info/sparse-checkout
 echo "StRoot/StFcs*" >> .git/info/sparse-checkout
