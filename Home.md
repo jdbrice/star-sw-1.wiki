@@ -1,10 +1,13 @@
 Welcome to the fwd-software wiki!
 
 ## Weekly meetings
+When: Fridays, 11am EST
+
 ZOOM connection:  
 https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
-### Presentations
+
+### Meeting notes / Presentations
 - January 5, 2024 
   - Daniel : [Software Tutorial](https://drupal.star.bnl.gov/STAR/system/files/jdb_sw_tutorial.pdf)
 - December 15, 2023 
