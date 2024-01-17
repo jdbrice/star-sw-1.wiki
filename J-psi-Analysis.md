@@ -2,6 +2,8 @@
 [08/25/2023] https://drupal.star.bnl.gov/STAR/system/files/Jpsi_ZeroField.pdf
 * First look at using StFcsDiLeptonMaker to find J/psis in a small zero-field data sample with StEvent
 
+[08/11/2023] https://drupal.star.bnl.gov/STAR/system/files/Jpsi_gun_working.pdf
+* Example in simulation with full tracking, calorimeter matching, and StFcsDiLeptonMaker for J/psi finding, with J/psi gun and full Pythia simulation
 --
 
 ## Dec 20, 2023
