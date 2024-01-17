@@ -1,3 +1,8 @@
+## List of presentations
+[08/25/2023] https://drupal.star.bnl.gov/STAR/system/files/Jpsi_ZeroField.pdf
+* First look at using StFcsDiLeptonMaker to find J/psis in a small zero-field data sample with StEvent
+
+--
 
 ## Dec 20, 2023
 - sim/jpsi.C : can generate j/psi to ee or j/psi to mumu
