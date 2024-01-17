@@ -65,6 +65,14 @@ git checkout dev
 
 Note: The `main` branch is kept in sync with the star-bnl repo.
 
+## Environment on RCF / SDCC
+
+The standard `dev` environment should work for all fwd macros:
+```
+starver dev
+```
+Note: In the docker container the environment is already initialized
+
 ## Running single particle gun
 ```
 ln -s StRoot/StFwdTrackMaker/macros/sim/ .
