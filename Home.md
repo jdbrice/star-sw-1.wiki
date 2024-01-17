@@ -71,7 +71,7 @@ The standard `dev` environment should work for all fwd macros:
 ```
 starver dev
 ```
-Note: In the docker container the environment is already initialized
+Note: In the docker container the environment is already initialized (in fact `starver` does not exist in the container)
 
 ## Running single particle gun
 ```
