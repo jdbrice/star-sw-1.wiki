@@ -4,7 +4,6 @@
 
 [08/11/2023] https://drupal.star.bnl.gov/STAR/system/files/Jpsi_gun_working.pdf
 * Example in simulation with full tracking, calorimeter matching, and StFcsDiLeptonMaker for J/psi finding, with J/psi gun and full Pythia simulation
---
 
 ## Dec 20, 2023
 - sim/jpsi.C : can generate j/psi to ee or j/psi to mumu
