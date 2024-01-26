@@ -71,7 +71,7 @@ root4star -b -q -l StRoot/StFwdTrackMaker/macro/build_geom.C
 ```
 this should produce a file (by default) named `fGeom.root`
 
-### Run PicoDst generation on a MuDst input file
+### 2. Run PicoDst generation on a MuDst input file
 
 PicoDsts can be generated using standard tracking options via the `must/pico.C` macro. For example:
 ```
