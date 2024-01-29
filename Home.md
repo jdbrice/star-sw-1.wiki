@@ -143,7 +143,7 @@ Note: the `LD_LIBRARY_PATH` must be updated as above or the local code will not 
 - MuDst productions:
   - Small Low-lumi Zero Field production (private with Fwd) : /gpfs01/star/pwg_tasks/FwdCalib/PROD/ZeroField-10-05-2023-32bit
 - Standard productions:
-- Production of Run22 p+p (without fwd tracking) : `get_file_list.pl -delim / -keys path,filename -cond  production=P23if,trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,storage=local -limit 100`
+- Production of Run22 p+p (without fwd tracking) : `get_file_list.pl -delim / -keys path,filename -cond  production=P23if,trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,storage=NFS -limit 100`
 
  
 
