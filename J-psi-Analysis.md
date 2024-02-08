@@ -1,4 +1,7 @@
 ## List of presentations
+[01/26/2024] https://drupal.star.bnl.gov/STAR/system/files/SimulationAfterUpdates_0.pdf
+* After Daniel's updates, revisiting single-particle (mu+, J/psi->mumu, J/psi->ee) simulation tracking/calorimetry + J/psi reconstruction with a track-based approach from Daniel (StFwdJPsiMaker), and a calorimetry-first approach from Akio (StFcsDiLeptonMaker)
+
 [08/25/2023] https://drupal.star.bnl.gov/STAR/system/files/Jpsi_ZeroField.pdf
 * First look at using StFcsDiLeptonMaker to find J/psis in a small zero-field data sample with StEvent
 
