@@ -145,5 +145,9 @@ Note: the `LD_LIBRARY_PATH` must be updated as above or the local code will not 
 - Standard productions:
 - Production of Run22 p+p (without fwd tracking) : `get_file_list.pl -delim / -keys path,filename -cond  production=P23if,trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,storage=NFS -limit 100`
 
+## Valgrind check on RCF:
+```
+valgrind --leak-check=yes root4star -b -q -l 'sim/sim.C( 10000, "StFwdTrackMaker_ideal_sim_fst_seed.root", true, true, false )' >& valgrind_check.txt
+```
  
 
