@@ -25,14 +25,22 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
 ## TODO
 - [ ] Add scripts / directions to Wiki for running Pythia with FWD codes 
+- [ ] Alignment
+  - [ ] We need a calendar of the data to see when we have data that works for various 
+  - [ ] Make diagram for the bias
+  - [ ] Can we correct for the bias for known acceptance effect
+  - [ ] Simulate the missing FTT module and see how the alignment with FTT-first works
+  - [ ] Send email to get Amarise + Gavin
+  - [ ] Run on data: previously it worked, need to verify again
+  - [ ] 
 - [ ] Pico Dst Integration
   - [x] Meeting, invite Grigory for discussion
-  - [ ] FCS Hits 
+  - [x] FCS Hits 
   - [x] FCS Clusters
-  - [ ] Ftt Points (Won't be in Pico)
-  - [ ] Fst Points (Not needed now)
+  - [x] Ftt Points (Won't be in Pico)
+  - [x] Fst Points (Not needed now)
   - [x] Fwd Tracks
-  - [ ] Associations between FWD tracks and FCS clusters
+  - [x] Associations between FWD tracks and FCS clusters
 - [o] J/psi analysis
   - [ ] Prediction of events needed for a J/psi peak 
   - [x] J/psi analysis (simulation closure)
