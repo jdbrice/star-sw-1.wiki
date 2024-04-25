@@ -153,6 +153,16 @@ Note: the `LD_LIBRARY_PATH` must be updated as above or the local code will not 
 - Standard productions:
 - Production of Run22 p+p (without fwd tracking) : `get_file_list.pl -delim / -keys path,filename -cond  production=P23if,trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,storage=NFS -limit 100`
 
+### 2024 Production of st_fwd stream with no TPC and no tracking
+ - Details
+   + Production Tag: P24ia
+   + Chain Options: "B2022a,BAna,ppOpt,trgd,ZDCvtx,fcs,fst,ftt,fstMuRawHit,-ITTF,-TpcIT,-iTpcIT,-tpx,-tpcx,-TpcHitMover,BEmcChkStat,-EventQA,-picoWrite"
+   + All runs after and including 22359013
+   + How to "get file list" of data on distributed disk `get_file_list.pl -keys path,filename -cond 'trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,production=P24ia,sname2=st_fwd' -distinct -delim '/' -limit 10`
+ - Sample files:
+   - /star/data102/reco/production_pp500_2022/ReversedFullField/P24ia/2021/359/22359013/st_fwd_22359013_raw_1000039.MuDst.root
+   - /star/data106/reco/production_pp500_2022/ReversedFullField/P24ia/2021/359/22359013/st_fwd_22359013_raw_1000040.MuDst.root
+
 ## Valgrind check on RCF:
 ```
 valgrind --leak-check=yes root4star -b -q -l 'sim/sim.C( 10000, "StFwdTrackMaker_ideal_sim_fst_seed.root", true, true, false )' >& valgrind_check.txt
