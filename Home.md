@@ -129,7 +129,8 @@ How to run Pythia for the FWD tracking...
 First, install and configure docker.
 Then run this from within the code directory (`star-sw-fwd`):
 ```
-docker run --rm -ti  -v `pwd`:/work/ --name fwd ghcr.io/star-bnl/star-sw:SL23f_0-root5-gcc11
+docker run --rm -ti -v /home/jdb/star/ssw/star-sw-fwd:/work/ --name fwd ghcr.io/star-bnl/star-sw:SL24a_0-root5-gcc11
+
 ```
 
 The first time this will pull and extract the `ghcr.io/star-bnl/star-sw:SL23f_0-root5-gcc11` image. If for some reason this image no longer works, you can find pre-built images at: https://github.com/star-bnl/star-sw/pkgs/container/star-sw
