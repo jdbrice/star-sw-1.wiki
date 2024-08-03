@@ -8,6 +8,10 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
 
 ### Meeting notes / Presentations
+- August 2nd, 2024
+  - Should we add TPC tracking to the production? How much time would it increase the prod? 
+  - Make sure we add both to chain - and make sure the FwdTrack has a safety for slow events.
+  -   
 - January 5, 2024 
   - Daniel : [Software Tutorial](https://drupal.star.bnl.gov/STAR/system/files/jdb_sw_tutorial.pdf)
 - December 15, 2023 
