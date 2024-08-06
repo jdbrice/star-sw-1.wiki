@@ -133,7 +133,7 @@ How to run Pythia for the FWD tracking...
 First, install and configure docker.
 Then run this from within the code directory (`star-sw-fwd`):
 ```
-docker run --rm -ti -v /home/jdb/star/ssw/star-sw-fwd:/work/ --name fwd ghcr.io/star-bnl/star-sw:SL24a_0-root5-gcc11
+docker run --rm -ti -v `pwd`:/work/ --name fwd ghcr.io/star-bnl/star-sw:SL24a_0-root5-gcc11
 
 ```
 
