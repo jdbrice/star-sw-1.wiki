@@ -1,7 +1,7 @@
 Welcome to the fwd-software wiki!
 
 ## Weekly meetings
-When: Fridays, 11am EST
+When: Wednesdays, 11am EST
 
 ZOOM connection:  
 https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
