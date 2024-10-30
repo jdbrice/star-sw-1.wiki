@@ -8,6 +8,9 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
 
 ### Meeting notes / Presentations
+
+- Oct 30, 2024
+
 - August 2nd, 2024
   - Should we add TPC tracking to the production? How much time would it increase the prod? 
   - Make sure we add both to chain - and make sure the FwdTrack has a safety for slow events.
@@ -29,31 +32,11 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
 ## TODO
 - [ ] Add scripts / directions to Wiki for running Pythia with FWD codes 
-- [ ] Alignment
-  - [ ] We need a calendar of the data to see when we have data that works for various 
-  - [ ] Make diagram for the bias
-  - [ ] Can we correct for the bias for known acceptance effect
-  - [ ] Simulate the missing FTT module and see how the alignment with FTT-first works
-  - [ ] Send email to get Amarise + Gavin
-  - [ ] Run on data: previously it worked, need to verify again
-  - [ ] 
+- [ ] We need a calendar of the data to see when we have data that works for various 
 - [ ] Pico Dst Integration
-  - [x] Meeting, invite Grigory for discussion
-  - [x] FCS Hits 
-  - [x] FCS Clusters
-  - [x] Ftt Points (Won't be in Pico)
-  - [x] Fst Points (Not needed now)
-  - [x] Fwd Tracks
-  - [x] Associations between FWD tracks and FCS clusters
 - [o] J/psi analysis
   - [ ] Prediction of events needed for a J/psi peak 
-  - [x] J/psi analysis (simulation closure)
   - [ ] J/psi analysis on data, basic QA
-- [ ] (Zhen) StRoot: Integration of sTGC point maker
-- [ ] (Zhen) StRoot: Integration of sTGC slow sim
-- [ ] (OSU student) Fwd Tracking : FST Track finding in Field On
-- [x] (Daniel) Production : Must -> StEvent util code for productions with only MuDst. Needed for running Fwd Tracking after burner (because Ftt Point maker is not integrated)
-- [x] (Daniel) Fwd Tracking : code-driven config
 
 ## Accessing up-to-date code
 Up-to-date private codes (not yet in STAR StRoot) can be found at https://github.com/jdbrice/star-sw-1 
