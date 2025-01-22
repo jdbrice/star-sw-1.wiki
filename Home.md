@@ -15,7 +15,9 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
   *  Presentation from Xihe on Alignment:  
      * https://drupal.star.bnl.gov/STAR/system/files/Fwd_summary_Jan22_2025.pdf
      * comments: try to use the fewest FST parameters (constrain what we can from survey data)
-
+  *  David K: Update typo and `det` for the EPD location 
+  * Manny:
+     * check fstFastSim BFC opt
 
 
 - Oct 30, 2024
