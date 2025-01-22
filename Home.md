@@ -9,6 +9,15 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
 ### Meeting notes / Presentations
 
+* January 22, 2025:
+  * Discussion of the FWD software updates since ~October 2024 (mostly clean up and move of test cases out of FwdTrackMaker)
+  *  Request for some feedback on the Pythia sample (1M events in StEvent, MuDst, Pico) - need confidence for full production
+  *  Presentation from Xihe on Alignment:  
+     * https://drupal.star.bnl.gov/STAR/system/files/Fwd_summary_Jan22_2025.pdf
+     * comments: try to use the fewest FST parameters (constrain what we can from survey data)
+
+
+
 - Oct 30, 2024
 
 - August 2nd, 2024
