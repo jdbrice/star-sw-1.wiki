@@ -1,8 +1,9 @@
 ## Pythia FZD files
 - Sample m302024: /gpfs01/star/pwg/mrosales/jetFinderTest2024/star-sw/Jet_Data_NoFilter_500/
-  - each file contains 10K Events ~ 1M total 
-
-
+  - Each file contains 10K Events ~ 1M total
+  - Each file was produced under the StarPythia Framework ( [STAR TUNE](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.100.052005) ) version 6.4.28 for reference of the macro that was used see [runPythia.C](https://github.com/jdbrice/star-sw-1/blob/main/StRoot/StFwdTrackMaker/macro/sim/runPythia.C) 
+  - The corresponding processes that are allowed are those that fall under QCD and are set through msel=1. 
+  - Additionally a minimum partonic PT cut was made of 5 GeV thcouh ckin(3). 
 
 ## Produced simulation files
 - sample m302024: /gpfs01/star/pwg_tasks/FwdCalib/PROD/pythia-oct-30-2024-with-FCS/ (date oct 30, 2024, git: 01f5d0)
