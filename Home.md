@@ -41,14 +41,6 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
   - Sean Preins, Barak Schmookler [FCS Jet Calibration](https://drupal.star.bnl.gov/STAR/system/files/FCS%20Jet%20Calibration%20Nov-17_0.pdf)
 
 
-## TODO
-- [ ] Add scripts / directions to Wiki for running Pythia with FWD codes 
-- [ ] We need a calendar of the data to see when we have data that works for various 
-- [ ] Pico Dst Integration
-- [o] J/psi analysis
-  - [ ] Prediction of events needed for a J/psi peak 
-  - [ ] J/psi analysis on data, basic QA
-
 ## Accessing up-to-date code
 Up-to-date private codes (not yet in STAR StRoot) can be found at https://github.com/jdbrice/star-sw-1 
 
@@ -86,31 +78,7 @@ ln -s StRoot/StFwdTrackMaker/macros/sim/ .
 ```
 this will generate a `sim.fzd` file
 
-## Ideal tracking (use truth info)
-The scripts below will run `sim.fzd` in the project root directory.
-You can then run the ideal tracking (MC track finding + MC momentum as fit seed) with:
-```
-./sim/ideal-sim-ftt-seed <nEvents>
-```
-OR
-for FST seed finding:
-```
-./sim/ideal-sim-fst-seed <nEvents>
-```
-
-## Realistic tracking on simulation
-Realistic tracking does not use any truth information. It performs CA track finding from FST or FTT hits (per config).
-It performs track fitting using the seed points with a circle fit to determine initial momentum for the fit.
-The scripts below will run `sim.fzd` in the project root directory.
-```
-./sim/real-sim-ftt-seed <nEvents>
-```
-OR for FST seed finding
-```
-./sim/real-sim-fst-seed <nEvents>
-```
-
-## Simulating J/psi
+## Simulating using the J/psi gun
 ```sh
 ./sim/jpsi <nEvents>
 ```
