@@ -1,4 +1,13 @@
 # Background Information
+The STAR Fwd tracker follows a common track finding + fitting procedure:
+1. `Hits` are loaded from various detectors (FST, sTGC, EPD) and sorted into hitmaps 
+2. Track Finding via pattern recognition using a cellular automata approach.
+3. Track Fitting of all track `seeds` found in the pattern recognition step
+4. Track Fitting in multiple steps:
+> 1. Global track fitting: Only measurements from FWD detectors are used
+> 2. Beamline track fitting: FWD measurements + beam line (0, 0, 0) -> (+/-0.1, +/-0.1, +/-100) (TODO: use calibrated beam line)
+> 3. Primary track Fitting: FWD measurements + event primary vertex
+> 4. FWD vertex + track fitting: FWD vertices are fit from global tracks (see ...) and then tracks are refit with the vertices they belong to.
 
 # Running the FWD track maker
 
