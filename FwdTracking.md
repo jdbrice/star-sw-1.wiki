@@ -77,78 +77,26 @@ star-submit daq/submit.xml
 ```
 
 
-## Products and artifacts
+## StFwdHitLoader
+The StFwdHitLoader is responsible for loading in the FST, sTGC and EPD hits from various sources (GEANT, StEvent, MuDst)
+source:
+- StRoot/StFwdTrackMaker/StFwdHitLoader.h
+- StRoot/StFwdTrackMaker/StFwdHitLoader.cxx
 
-The primary product of `StFwdTrackMaker` is the collection of `FwdTracks` stored in `StEvent/StFwdTrackCollection`. See the `StEvent/StFwdTrack.h` for the data included there. In principle it is everything needed for an analysis. And if not, feel free to make a pull request.
+### Usage
+The default hit source for all detectors is `StEvent`. Even when running e.g. MuDst->PicoDst conversion, the StMuDst2StEventMaker is run, so the default `StEvent` source works for all production cases. 
 
-The `StFwdTrackMaker` can also be configured to output QA histograms. These are mostly used to debug the tracking itself:
-
-```cpp
-fwdTrack->SetGenerateHistograms( true );
+You may want to override the hit source for various reasons (running on simulation). You do not use the StFwdHitLoader directly, you can set the hit source via:
+```
+void StFwdTrackMaker::setFttHitSource( StFwdHitLoader::DataSource ds )
+void StFwdTrackMaker::setFstHitSource( StFwdHitLoader::DataSource ds )
+void StFwdTrackMaker::setEpdHitSource( StFwdHitLoader::DataSource ds )
 ```
 
-The output filename is specified in the configuration with the top-level node:
-
-```xml
-<Output url="qa_histogram_file.root" />
+The `enum` is provided for clarity:
+```
+enum DataSource { GEANT=0, STEVENT, MUDST, IGNORE };
 ```
 
-The `StFwdTrackMaker` can also be configured to output a simple `ROOT TTree`. This is very useful for simple analysis or for investigating the performance of the tracking:
-
-```cpp
-fwdTrack->SetGenerateTree( true );
-```
-
-The TTree data members are defined by the `struct FwdTreeData` at the top of `StFwdTrackMaker.h`
-
-```cpp
-struct FwdTreeData {
-  
-    // hits from the sTGC;
-    int fttN;
-    vector<float> fttX, fttY, fttZ;
-    vector<int> fttVolumeId;
-    // Only avalaible for hits if MC
-    vector<float> fttPt;
-    vector<int> fttTrackId, fttVertexId;
-
-    // todo: add FST hits
-
-    // RC tracks
-    int rcN;
-    vector<float> rcPt, rcEta, rcPhi, rcQuality;
-    vector<int> rcTrackId, rcNumFst, rcCharge;
-
-    // MC Tracks
-    int mcN;
-    vector<float> mcPt, mcEta, mcPhi;
-    vector<int> mcVertexId, mcCharge;
-
-    // MC Level vertex info
-    // maybe use also for TPC vertex if available in data
-    int vmcN;
-    vector<float> vmcX, vmcY, vmcZ;
-
-    // track projections (those stored in StFwdTrack)
-    int tprojN;
-    vector<float> tprojX, tprojY, tprojZ;
-    vector<int> tprojIdD, tprojIdT;
-
-    // RAVE reco vertices
-    int vrcN;
-    vector<float> vrcX, vrcY, vrcZ;
-
-    // Track hit deltas, useful for alignment checks
-    int thdN;
-    vector<float> thdX, thdY, thaZ;
-
-    // Track finding computed criteria 
-    // WIP, not filled as off 06-02-2022
-    std::map<string, std::vector<float>> Crits;
-    std::map<string, std::vector<int>> CritTrackIds;
-};
-```
-
-Finally, the tracking code can produce visualization data in the [Wavefront OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file format for 3D graphics. If you are interested ask me for more details.
-
-# Configuration
+However, in root5 it doesnt seem to work in a macro without including the header, so you can use [0, 1, 2, 3] accordingly. 
+Note: you can set a detector to `IGNORE` (3) to intentionally ignore all hits from that detector. 
