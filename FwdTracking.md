@@ -80,17 +80,17 @@ star-submit daq/submit.xml
 ## StFwdHitLoader
 The StFwdHitLoader is responsible for loading in the FST, sTGC and EPD hits from various sources (GEANT, StEvent, MuDst)
 source:
-- StRoot/StFwdTrackMaker/StFwdHitLoader.h
-- StRoot/StFwdTrackMaker/StFwdHitLoader.cxx
+- `StRoot/StFwdTrackMaker/StFwdHitLoader.h`
+- `StRoot/StFwdTrackMaker/StFwdHitLoader.cxx`
 
 ### Usage
 The default hit source for all detectors is `StEvent`. Even when running e.g. MuDst->PicoDst conversion, the StMuDst2StEventMaker is run, so the default `StEvent` source works for all production cases. 
 
 You may want to override the hit source for various reasons (running on simulation). You do not use the StFwdHitLoader directly, you can set the hit source via:
 ```cpp
-void StFwdTrackMaker::setFttHitSource( StFwdHitLoader::DataSource ds )
-void StFwdTrackMaker::setFstHitSource( StFwdHitLoader::DataSource ds )
-void StFwdTrackMaker::setEpdHitSource( StFwdHitLoader::DataSource ds )
+void StFwdTrackMaker::setFttHitSource( StFwdHitLoader::DataSource ds );
+void StFwdTrackMaker::setFstHitSource( StFwdHitLoader::DataSource ds );
+void StFwdTrackMaker::setEpdHitSource( StFwdHitLoader::DataSource ds );
 ```
 
 The `enum` is provided for clarity:
