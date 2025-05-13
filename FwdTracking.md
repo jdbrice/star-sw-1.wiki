@@ -45,13 +45,6 @@ the `daq_track.C` macro just loads necessary libraries and performs some setup t
 in, dev2022, db, StEvent, MuDST, fcs, fst, ftt
 ```
 
-Note: producing the event visualizations is very slow, so make sure to turn it off if you dont need it:
-
-```cpp
-fwdTrack->SetVisualize( false );
-```
-
-
 ### Submitting jobs to condor
 
 See the provided submission script: [StFwdTrackMaker/macro/daq/submit.xml](https://github.com/jdbrice/star-sw-1/blob/fwd-tracking/StRoot/StFwdTrackMaker/macro/daq/submit.xml)
