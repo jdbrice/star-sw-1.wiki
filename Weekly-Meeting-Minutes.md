@@ -17,3 +17,9 @@
 * Notes from Barak:
   * we need to check the fitting to see if we have a singularity at theta=0, maybe design the fit seeds to prevent this
   * Try skipping global track fit, going straight to beamline, primary (use the seeds directly) -> this gives e.g. seeds of 2 hit points a better chance since the PV (beamline) provides enough constraint for a real track fit (3 points minimum). 
+
+~40% efficiency (Blue is all global seeds, Red are GOOD global fits)
+![Screenshot 2025-05-21 at 12 05 28 PM](https://github.com/user-attachments/assets/e5cd2804-2a56-46bd-9328-16027e9fb161)
+
+
+
