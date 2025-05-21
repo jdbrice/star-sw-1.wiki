@@ -10,3 +10,10 @@
 * Alignment Status: on hold last week as student is busy with conference. Ask about "LOCAL" FST hit position -> talk about the issue that was found with it.
 * People at OSU now working on FWD: Balasz (Lambda), Amarise (Track finding), Olivia (Resolution studies), Xihe (Alignment)
 
+* Notes from David:
+  * Integrate EPD vertex finding code from David 
+  * FCS Collection PreShower calibration based on calibrated EPD nMIPs (good project for undergrad)
+  * Cross check the scale factor for EPD time difference to vertex. Use TPC vertex to check EPD vertex to see if there is an offset / scale (timing of EPD electronics)
+* Notes from Barak:
+  * we need to check the fitting to see if we have a singularity at theta=0, maybe design the fit seeds to prevent this
+  * Try skipping global track fit, going straight to beamline, primary (use the seeds directly) -> this gives e.g. seeds of 2 hit points a better chance since the PV (beamline) provides enough constraint for a real track fit (3 points minimum). 
