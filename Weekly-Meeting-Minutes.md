@@ -1,6 +1,14 @@
 # June 18
 - we missed 2 meetings in a row bc of my travel
-- 
+- Discussion of the lambda, psi, single particle gen scripts and submit files
+- Use of Alma9 nodes for running jobs (see tutorials here: https://star-juniors.github.io/software/a9.html)
+- FZD and productions under corresponding directories on FWDCalib disk: /gpfs01/star/pwg_tasks/FwdCalib/
+- Emily's presentation
+ - Try using tighter track selection (chi^2 cuts) and selecting global / BLC / primary
+ - Use the newest Pythia sample to be consistent
+- Todo:
+  - Make sure GitHub is up-to-date
+  - post productions for all sets, including running on the production_pp data
 
 # May 21, 2025
 * FwdFitQAMaker: Does a lot of things that people should be aware of - go through Pythia Plots as examples -> please add to this instead of creating your own QA maker! Note the difference with the FwdQAMaker
