@@ -1,3 +1,7 @@
+# June 18
+- we missed 2 meetings in a row bc of my travel
+- 
+
 # May 21, 2025
 * FwdFitQAMaker: Does a lot of things that people should be aware of - go through Pythia Plots as examples -> please add to this instead of creating your own QA maker! Note the difference with the FwdQAMaker
 * Pythia Production: Track types and refit (+EPD) -> Global, Beamline, Primary, Secondary
