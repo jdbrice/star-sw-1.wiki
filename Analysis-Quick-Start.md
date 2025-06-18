@@ -12,12 +12,12 @@ will produce `lambda_analysis.root` with various histograms
 
 
 ### Looping on FwdTracks
-```
+```c++
 for (int j = 0; j < fwdTracks->GetEntriesFast(); ++j) {
    StPicoFwdTrack *fwdTrack = static_cast<StPicoFwdTrack*>(fwdTracks->At(j));
    if (!fwdTrack) continue;
 }
-
+```
 
 ### Accessing Additional PicoDst branches
 The example includes access to the following PicoDst branches:
