@@ -7,6 +7,19 @@ ZOOM connection:
 https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 
 
+# Single Particle Efficiency (June 25, 2025) 
+
+![efficiency_comparison_muon_minus](https://github.com/user-attachments/assets/5c7f457f-0d9f-4992-b502-aaad30884d68)
+![efficiency_comparison_pion_plus](https://github.com/user-attachments/assets/88ad85e0-f1fa-48c3-bec5-b69909781e39)
+
+# Single Particle Charge MisID rate
+![charge_comparison_eta_muon_minus](https://github.com/user-attachments/assets/b6efd17c-8e90-4a35-9e6d-8792376017f7)
+![charge_comparison_eta_pion_plus](https://github.com/user-attachments/assets/9975e279-4135-4eb4-88bf-62fbbbe0acc1)
+
+
+
+
+
 ### Meeting notes / Presentations
 
 * January 22, 2025:
