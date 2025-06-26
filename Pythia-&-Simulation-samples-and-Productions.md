@@ -6,8 +6,18 @@
 - 100K Jpsi -> e+ + e-
   - FZD: /gpfs01/star/pwg_tasks/FwdCalib/FZD/jpsi/
   - PROD:
-
-
+- 100K pi+
+  - FZD: /gpfs01/star/pwg_tasks/FwdCalib/FZD/single_muon_plus/
+  - PROD: 
+- 100K pi-
+  - FZD: /gpfs01/star/pwg_tasks/FwdCalib/FZD/single_pion_minus/
+  - PROD: 
+- 500K mu-
+  - FZD: /gpfs01/star/pwg_tasks/FwdCalib/FZD/single_muon_minus/
+  - PROD:
+- 500K mu+
+  - FZD: /gpfs01/star/pwg_tasks/FwdCalib/FZD/single_muon_plus/
+  - PROD: 
 
 
 ## Pythia FZD files
