@@ -2,7 +2,7 @@
 This is a Quickstart tutorial for PicoDst based analysis of the FWD tracks
 
 
-# Example PicoDst analysis codes:
+## Example PicoDst analysis codes:
 Quickstart code is available in `StRoot/StFwdTrackMaker/macro/pico`
 - See the `lambda_ana.C` for an example macro that reads from PicoDst to analyze both the MC tracks and FwdTracks (this example is used below). 
 - An analysis to look for Lambda's in real data (similar to above, without the McTrack parts) - `data_lambda.C`
@@ -28,8 +28,8 @@ for (int j = 0; j < fwdTracks->GetEntriesFast(); ++j) {
 ```
 
 
-# Standalone (ROOT dependency only)
-To make analysis easier, I have provided standalone branch types for the most common branches needed in an analysis of FWD detector systems.
+## Standalone (ROOT dependency only)
+To make analysis easier, I have provided standalone branch types for the most common branches needed in an analysis of FWD detector systems. (This is how the `lambda_ana.C` example above works)
 The example includes access to the following PicoDst branches:
 - McTrack
 - McVertex
