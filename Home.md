@@ -1,7 +1,7 @@
 Welcome to the fwd-software wiki!
 
 # Weekly meetings
-When: Wednesdays, 11am EST
+When: Tuesday, 1pm EST
 
 ZOOM connection:  
 https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
@@ -84,8 +84,9 @@ Note: the `LD_LIBRARY_PATH` must be updated as above or the local code will not 
 # Productions and locations
 - DAQ files on disk: /gpfs01/star/pwg_tasks/FwdCalib/DAQ
 - generically productions at: /gpfs01/star/pwg_tasks/FwdCalib/PROD
-- Standard (semi-)official productions:
-- Production of Run22 p+p (without fwd tracking) : `get_file_list.pl -delim / -keys path,filename -cond  production=P23if,trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,storage=NFS -limit 100`
+
+### Production of Run22 p+p (without fwd tracking) 
+- `get_file_list.pl -delim / -keys path,filename -cond  production=P23if,trgsetupname=production_pp500_2022,filetype=daq_reco_mudst,storage=NFS -limit 100`
 ```/star/data67/reco/production_pp500_2022/ReversedFullField/P23if/2021/356/22356022/st_fwd_22356022_raw_2500032.MuDst.root
 /star/data61/reco/production_pp500_2022/ReversedFullField/P23if/2021/356/22356014/st_fwd_22356014_raw_6000032.MuDst.root
 /star/data31/reco/production_pp500_2022/ReversedFullField/P23if/2021/356/22356011/st_fwd_22356011_raw_5000014.MuDst.root
