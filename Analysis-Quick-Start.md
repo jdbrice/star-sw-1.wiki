@@ -26,8 +26,6 @@ for (int j = 0; j < fwdTracks->GetEntriesFast(); ++j) {
    auto mcTrack = static_cast<StPicoMcTrack*>(mcTracks->At(fwdTrack->idTruth() - 1));
 }
 ```
-Or for 
-
 
 
 # Standalone (ROOT dependency only)
