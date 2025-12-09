@@ -1,6 +1,7 @@
 
- This is a Quickstart tutorial for PicoDst based analysis of the FWD tracks
+This is a Quickstart tutorial for PicoDst based analysis of the FWD tracks
 
+# Standalone (ROOT dependency only)
 ## Accessing code:
 Quickstart code is available in `StRoot/StFwdTrackMaker/macro/pico`
 See the `lambda_ana.C` for an example macro that reads from PicoDst to analyze both the MC tracks and FwdTracks. 
