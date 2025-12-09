@@ -1,11 +1,10 @@
 Welcome to the fwd-software wiki!
 
-## Weekly meetings
+# Weekly meetings
 When: Wednesdays, 11am EST
 
 ZOOM connection:  
 https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
-
 
 # Single Particle Efficiency (June 25, 2025) 
 
@@ -17,7 +16,7 @@ https://osu.zoom.us/j/92668696344?pwd=UVpzV2FmeU8ycGtaUzVtQ3FTNjJzdz09
 ![charge_comparison_eta_pion_plus](https://github.com/user-attachments/assets/9975e279-4135-4eb4-88bf-62fbbbe0acc1)
 
 
-## Accessing up-to-date code
+# Accessing up-to-date code
 
 As of Dec 2025: 
 - All essential packages are available in StRoot (official star library)
@@ -44,7 +43,7 @@ git checkout dev
 
 Note: The `main` branch is kept in sync with the star-bnl repo and therefore is essentially the same as `dev`.
 
-## Environment on RCF / SDCC
+# Environment on RCF / SDCC
 
 The standard `dev` environment should work for all fwd macros:
 ```
@@ -61,7 +60,7 @@ You can (and generally should) run in 64bit mode by executing this after the lib
 setup 64b
 ```
 
-## Running inside a container (using docker or e.g. apptainer)
+# Running inside a container (using docker or e.g. apptainer)
 First, install and configure docker.
 Then run this from within the code directory (`star-sw-fwd`):
 ```
